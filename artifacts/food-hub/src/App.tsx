@@ -11,6 +11,8 @@ import OrderPage from "@/pages/order";
 import BookPage from "@/pages/book";
 import OrderConfirmationPage from "@/pages/order-confirmation";
 import BookingConfirmationPage from "@/pages/booking-confirmation";
+import AboutPage from "@/pages/about";
+import LocationPage from "@/pages/location";
 
 const queryClient = new QueryClient();
 
@@ -28,6 +30,8 @@ function Router() {
         <Route path="/booking-confirmation/:id">
           {(params) => <BookingConfirmationPage id={params.id ?? ""} />}
         </Route>
+        <Route path="/about" component={AboutPage} />
+        <Route path="/location" component={LocationPage} />
         <Route component={NotFound} />
       </Switch>
     </Layout>
