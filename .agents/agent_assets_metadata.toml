@@ -84,3 +84,39 @@ id = "agpd8yP3eUAv1pFjjUdRI"
 uri = "file://artifacts/food-hub/public/images/panta-bhat.png"
 type = "image"
 title = "generated_image"
+
+[[generated]]
+id = "2dGUGytJOzKjvqvCRrrrC"
+uri = "file://artifacts/food-hub/public/images/mishti-doi.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "TMDONnDsZBWLwjE-Uk3vz"
+uri = "file://artifacts/food-hub/public/images/rasgulla.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "lGEMk5ptlOz3gBoumgGjs"
+uri = "file://artifacts/food-hub/public/images/borhani.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "sKRiY7X-nW3J3NBnSTnP0"
+uri = "file://artifacts/food-hub/public/images/firni.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "a5PGtLKKqaa-DCJuJCO3N"
+uri = "file://artifacts/food-hub/public/images/luchi.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "fIH6r1IHt5B1amuZfliWr"
+uri = "file://artifacts/food-hub/public/images/paratha.png"
+type = "image"
+title = "generated_image"
