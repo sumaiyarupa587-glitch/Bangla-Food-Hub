@@ -172,7 +172,7 @@ export default function Home() {
               </div>
               <h3 className="font-serif text-2xl font-bold mb-3">Location</h3>
               <p className="text-muted-foreground">123 Taste Avenue</p>
-              <p className="text-muted-foreground">Dhaka, Bangladesh</p>
+              <p className="text-muted-foreground">Khulna, Bangladesh</p>
             </motion.div>
 
             <motion.div 
