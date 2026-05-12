@@ -24,3 +24,63 @@ id = "iJwGw1Rac1ZVLSDquMHND"
 uri = "file://artifacts/food-hub/public/dal.png"
 type = "image"
 title = "Dal and Roti"
+
+[[generated]]
+id = "OWgnxGo9r52mb94HinOCC"
+uri = "file://artifacts/food-hub/public/images/chicken-biryani.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "sNJaCS8fAsol1ganTh-48"
+uri = "file://artifacts/food-hub/public/images/beef-kacchi-biryani.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "lOuPebOSOlsZzZgr4cSYz"
+uri = "file://artifacts/food-hub/public/images/hilsa-fish-curry.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "Cbg3YvdxpcxJi-Lp4gM5A"
+uri = "file://artifacts/food-hub/public/images/chingri-malai-curry.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "m_vWS-vn6YxjVWI8KGTsW"
+uri = "file://artifacts/food-hub/public/images/mutton-rezala.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "Huzf6AwLXeNVksVhCH9hy"
+uri = "file://artifacts/food-hub/public/images/beef-bhuna.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "T-Lgv3p0Vo_zitvdVQxnQ"
+uri = "file://artifacts/food-hub/public/images/chicken-tikka.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "OiSddAG-DxG-LpSrCTG71"
+uri = "file://artifacts/food-hub/public/images/dal-tadka.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "LVrO85m3snmx20uwfu9Wp"
+uri = "file://artifacts/food-hub/public/images/aloo-bhorta.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "agpd8yP3eUAv1pFjjUdRI"
+uri = "file://artifacts/food-hub/public/images/panta-bhat.png"
+type = "image"
+title = "generated_image"
