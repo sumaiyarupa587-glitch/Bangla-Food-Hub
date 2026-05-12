@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "wZ-NS2H4fMG1gaQ0o0H5W"
+uri = "file://artifacts/food-hub/public/hero.png"
+type = "image"
+title = "Bangladeshi restaurant hero"
+
+[[generated]]
+id = "KcY7vKpYXci7m_OK9HMgp"
+uri = "file://artifacts/food-hub/public/biryani.png"
+type = "image"
+title = "Biryani"
+
+[[generated]]
+id = "dODu8Q0sVR3qkcnJXPTIN"
+uri = "file://artifacts/food-hub/public/hilsa.png"
+type = "image"
+title = "Hilsa fish curry"
+
+[[generated]]
+id = "iJwGw1Rac1ZVLSDquMHND"
+uri = "file://artifacts/food-hub/public/dal.png"
+type = "image"
+title = "Dal and Roti"
