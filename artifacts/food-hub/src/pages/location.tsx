@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
 import { Link } from "wouter";
 
-const RESTAURANT_ADDRESS = "123 Taste Avenue, Gulshan, Dhaka 1212, Bangladesh";
+const RESTAURANT_ADDRESS = "123 Taste Avenue, Khulna 9100, Bangladesh";
 const MAPS_LINK = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(RESTAURANT_ADDRESS)}`;
 const DIRECTIONS_LINK = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(RESTAURANT_ADDRESS)}`;
 
@@ -53,7 +53,7 @@ export default function LocationPage() {
             transition={{ delay: 0.1 }}
             className="text-primary-foreground/80 text-lg"
           >
-            We are located in the heart of Dhaka — come visit us or order from wherever you are.
+            We are located in the heart of Khulna — come visit us or order from wherever you are.
           </motion.p>
         </div>
       </div>
@@ -74,7 +74,7 @@ export default function LocationPage() {
               height="420"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14608.38990085295!2d90.40700435!3d23.78052255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7a0f6684045%3A0x49a65bb014c2e11c!2sGulshan%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1715000000000!5m2!1sen!2sbd"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58942.468608578454!2d89.50983715!3d22.84564585!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ff901efac79b59%3A0x88ae5e8bd19b3e3c!2sKhulna!5e0!3m2!1sen!2sbd!4v1715000000000!5m2!1sen!2sbd"
               style={{ border: 0 }}
               allowFullScreen
             />

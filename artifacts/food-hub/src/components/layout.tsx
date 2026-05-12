@@ -115,8 +115,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
             </div>
             <div>
               <h4 className="font-bold mb-4 text-lg">Visit Us</h4>
-              <p className="text-primary-foreground/80 mb-2">123 Taste Avenue, Gulshan</p>
-              <p className="text-primary-foreground/80 mb-2">Dhaka 1212, Bangladesh</p>
+              <p className="text-primary-foreground/80 mb-2">123 Taste Avenue</p>
+              <p className="text-primary-foreground/80 mb-2">Khulna 9100, Bangladesh</p>
               <p className="text-primary-foreground/80 mb-2">+880 123 456 7890</p>
               <p className="text-primary-foreground/80">hello@foodhub.com</p>
             </div>
