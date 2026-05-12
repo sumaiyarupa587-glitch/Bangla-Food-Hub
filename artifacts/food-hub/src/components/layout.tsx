@@ -1,6 +1,6 @@
 import React from "react";
 import { Link, useLocation } from "wouter";
-import { ShoppingBag, Menu as MenuIcon, UtensilsCrossed, CalendarDays, X } from "lucide-react";
+import { ShoppingBag, Menu as MenuIcon, UtensilsCrossed, CalendarDays, MapPin, Info } from "lucide-react";
 import { useCart } from "../lib/cart";
 import { Button } from "./ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "./ui/sheet";
@@ -14,6 +14,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
     { href: "/", label: "Home", icon: UtensilsCrossed },
     { href: "/menu", label: "Menu", icon: MenuIcon },
     { href: "/book", label: "Book a Table", icon: CalendarDays },
+    { href: "/location", label: "Location", icon: MapPin },
+    { href: "/about", label: "About Us", icon: Info },
   ];
 
   return (
@@ -103,13 +105,20 @@ export function Layout({ children }: { children: React.ReactNode }) {
                 <li>
                   <Link href="/book" className="text-primary-foreground/80 hover:text-secondary transition-colors">Book a Table</Link>
                 </li>
+                <li>
+                  <Link href="/location" className="text-primary-foreground/80 hover:text-secondary transition-colors">Location & Hours</Link>
+                </li>
+                <li>
+                  <Link href="/about" className="text-primary-foreground/80 hover:text-secondary transition-colors">About Us</Link>
+                </li>
               </ul>
             </div>
             <div>
               <h4 className="font-bold mb-4 text-lg">Visit Us</h4>
-              <p className="text-primary-foreground/80 mb-2">123 Taste Avenue</p>
-              <p className="text-primary-foreground/80 mb-2">Dhaka, Bangladesh</p>
-              <p className="text-primary-foreground/80">+880 123 456 7890</p>
+              <p className="text-primary-foreground/80 mb-2">123 Taste Avenue, Gulshan</p>
+              <p className="text-primary-foreground/80 mb-2">Dhaka 1212, Bangladesh</p>
+              <p className="text-primary-foreground/80 mb-2">+880 123 456 7890</p>
+              <p className="text-primary-foreground/80">hello@foodhub.com</p>
             </div>
           </div>
           <div className="border-t border-primary-foreground/20 mt-8 pt-8 text-center text-primary-foreground/60 text-sm">
