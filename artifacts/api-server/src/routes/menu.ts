@@ -1,5 +1,5 @@
 import { Router, type IRouter } from "express";
-import { eq } from "drizzle-orm";
+import { eq, asc } from "drizzle-orm";
 import { db, menuItemsTable } from "@workspace/db";
 import {
   ListMenuItemsQueryParams,
@@ -15,9 +15,10 @@ router.get("/menu", async (req, res): Promise<void> => {
     items = await db
       .select()
       .from(menuItemsTable)
-      .where(eq(menuItemsTable.category, query.data.category));
+      .where(eq(menuItemsTable.category, query.data.category))
+      .orderBy(asc(menuItemsTable.id));
   } else {
-    items = await db.select().from(menuItemsTable);
+    items = await db.select().from(menuItemsTable).orderBy(asc(menuItemsTable.id));
   }
   res.json(items.map((item) => ({
     ...item,
